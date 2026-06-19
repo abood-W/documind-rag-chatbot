@@ -1,0 +1,9 @@
+langchain
+langchain-mistralai
+langchain-community
+langchain-core
+langchain-text-splitters
+sentence-transformers
+chromadb
+gradio
+PyMuPDF
