@@ -55,36 +55,7 @@ Answer displayed in Gradio chatbot UI
 - If the answer isn't in the document, it says so (no hallucination)
 - Clean conversational chat interface
 
----
-
-## 🚀 Getting Started
-
-### Run Locally
-
-1. Clone the repository:
-```bash
-git clone https://huggingface.co/spaces/Abd-Al-Majeed/chatBot_app
-cd chatBot_app
-```
-
-2. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-3. Set your Mistral API key:
-```bash
-export MISTRAL_API_KEY=your_key_here
-```
-
-4. Run the app:
-```bash
-python app.py
-```
-
-### Run on Google Colab
-
-Open the notebook in Colab, add your `MISTRAL_API_KEY` to Colab secrets, and run all cells.
+n the notebook in Colab, add your `MISTRAL_API_KEY` to Colab secrets, and run all cells.
 
 ---
 
@@ -101,16 +72,6 @@ chromadb
 gradio
 PyMuPDF
 ```
-
----
-
-## 🔑 API Key Setup
-
-This project uses the **Mistral AI free API**.
-
-- Get your free key at: [console.mistral.ai](https://console.mistral.ai)
-- On HuggingFace Spaces: add it under **Settings → Variables and Secrets** as `MISTRAL_API_KEY`
-- Locally: set it as an environment variable
 
 ---
 
